@@ -1,4 +1,5 @@
-![Uploading ![Tableau de bord](tableau.png).png…]()
+<img width="634" height="357" alt="! Tableau de bord (tableau png)" src="https://github.com/user-attachments/assets/7d25b9fb-b534-4467-8c3b-008ebd024b48" />
+
 # projet-data-analyst
 # Tableau de bord d'analyse bancaire
 
