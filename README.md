@@ -23,3 +23,7 @@ Projet Power BI qui analyse les clients, les comptes et les transactions.
 2. Importation dans Power BI
 3. Nettoyage des données avec Power Query
 4. Création des mesures DAX et des visuels
+
+## Auteur
+**Brahim Annour**
+Informaticien, analyste de données et créateur de sites web
